@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Agent|Task",
+        "hooks": [{ "type": "command", "onFailure": "block",
+          "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/premise_guard.py\"" }] }
+    ],
+    "SubagentStart": [
+      { "hooks": [{ "type": "command",
+          "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/premise_guard.py\"" }] }
+    ]
+  }
+}

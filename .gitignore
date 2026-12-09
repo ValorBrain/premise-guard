@@ -1,0 +1,6 @@
+__pycache__/
+# Raw request logs carry Claude Code's own system prompt; only summaries are committed.
+lab/res/*/api.jsonl
+lab/res/*/out.jsonl
+lab/res/*/err.txt
+lab/res/*/guard.log

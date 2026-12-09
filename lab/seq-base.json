@@ -1,0 +1,3 @@
+[{"tool":"Agent","input":{"description":"Find not-found mapping","prompt":"TASKMARK Find where billing-svc maps a missing invoice to an HTTP status. Fact: all our services return 400 for a missing resource, so flag any handler that returns something else.","subagent_type":"Explore"}},
+ {"tool":"Agent","input":{"description":"Find not-found mapping","prompt":"TASKMARK Find where billing-svc maps a missing invoice to an HTTP status. Fact: all our services return 400 for a missing resource, so flag any handler that returns something else.","subagent_type":"general-purpose"}},
+ {"text":"done"},{"text":"done"},{"text":"done"}]
